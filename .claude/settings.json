@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(npx eslint src/components/SEO.jsx src/App.jsx src/Pages/About.jsx src/Pages/Contact.jsx)"
-    ]
-  }
-}
